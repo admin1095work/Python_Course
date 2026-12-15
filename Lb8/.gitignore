@@ -1,0 +1,40 @@
+# === PyCharm / JetBrains ===
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Сборка и пакеты
+build/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+wheels/
+
+# Виртуальные окружения и переменные среды
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# Кэш тестов и линтеров
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Системные файлы (macOS / Windows)
+.DS_Store
+Thumbs.db
